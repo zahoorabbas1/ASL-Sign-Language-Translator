@@ -78,30 +78,30 @@ VOICE_VOLUME = 1.0
 # COLORS
 # ============================================================
 
-BG = "#004D69"
-BG2 = "#048966"
+BG = "#F4F6F8"
+BG2 = "#FFFFFF"
 
-CARD = "#2B397F"
-CARD_HOVER = "#14253B"
+CARD = "#FFFFFF"
+CARD_HOVER = "#F8FAFC"
 
-BORDER = "#21344C"
+BORDER = "#E4E7EC"
 
-TEXT = "#F4F7FB"
-MUTED = "#8296AE"
+TEXT = "#172033"
+MUTED = "#7A8494"
 
-CYAN = "#27D9FF"
-CYAN_DARK = "#103848"
+CYAN = "#5B67F1"
+CYAN_DARK = "#EEF0FF"
 
-GREEN = "#35E69A"
-GREEN_DARK = "#123D31"
+GREEN = "#27856C"
+GREEN_DARK = "#EAF5F1"
 
-PURPLE = "#9182FF"
-PURPLE_DARK = "#29254B"
+PURPLE = "#7C73E6"
+PURPLE_DARK = "#F1EFFD"
 
-RED = "#FF6575"
-RED_DARK = "#41212A"
+RED = "#C85B63"
+RED_DARK = "#FBEEF0"
 
-YELLOW = "#FFD166"
+YELLOW = "#B88935"
 
 
 # ============================================================
@@ -1375,14 +1375,14 @@ class MainWindow(QMainWindow):
         central.setMinimumSize(0, 0)
 
         root.setContentsMargins(
-            18,
-            16,
-            18,
-            12
+            24,
+            20,
+            24,
+            16
         )
 
         root.setSpacing(
-            12
+            16
         )
 
         # ====================================================
@@ -1452,7 +1452,7 @@ class MainWindow(QMainWindow):
         content.setContentsMargins(0, 0, 0, 0)
 
         content.setSpacing(
-            12
+            16
         )
 
         # ====================================================
@@ -2288,7 +2288,7 @@ class MainWindow(QMainWindow):
 
         #appTitle {{
             font-size: 26px;
-            font-weight: 750;
+            font-weight: 700;
             color: {TEXT};
         }}
 
@@ -2300,9 +2300,9 @@ class MainWindow(QMainWindow):
         #cameraActive {{
             background: {GREEN_DARK};
             color: {GREEN};
-            border: 1px solid #24634F;
-            border-radius: 10px;
-            padding: 9px 14px;
+            border: 1px solid #D5E8DF;
+            border-radius: 8px;
+            padding: 8px 12px;
             font-size: 10px;
             font-weight: 700;
         }}
@@ -2315,14 +2315,14 @@ class MainWindow(QMainWindow):
         #card {{
             background: {CARD};
             border: 1px solid {BORDER};
-            border-radius: 18px;
+            border-radius: 14px;
         }}
 
         #sectionTitle {{
             color: {MUTED};
             font-size: 10px;
-            font-weight: 750;
-            letter-spacing: 1.5px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
         }}
 
 
@@ -2331,22 +2331,23 @@ class MainWindow(QMainWindow):
         =================================================== */
 
         #video {{
-            background: #030914;
-            border: 1px solid {BORDER};
-            border-radius: 14px;
+            background: #111827;
+            border: 1px solid #1F2937;
+            border-radius: 10px;
         }}
 
         #cameraHint {{
             color: {MUTED};
             font-size: 9px;
-            padding: 5px;
+            padding: 6px 4px 2px 4px;
         }}
 
         #fpsBadge {{
             background: {CYAN_DARK};
             color: {CYAN};
-            border-radius: 8px;
-            padding: 6px 10px;
+            border: 1px solid #DEE1FF;
+            border-radius: 7px;
+            padding: 5px 9px;
             font-size: 9px;
             font-weight: 700;
         }}
@@ -2358,7 +2359,7 @@ class MainWindow(QMainWindow):
 
         #bigSign {{
             font-size: 58px;
-            font-weight: 800;
+            font-weight: 700;
             color: {CYAN};
             padding: 8px;
         }}
@@ -2369,7 +2370,7 @@ class MainWindow(QMainWindow):
         }}
 
         QProgressBar {{
-            background: #081321;
+            background: #EDF0F4;
             border: none;
             border-radius: 5px;
             height: 8px;
@@ -2383,11 +2384,12 @@ class MainWindow(QMainWindow):
         #recognitionStatus {{
             background: {CYAN_DARK};
             color: {CYAN};
-            border-radius: 9px;
-            padding: 10px;
+            border: 1px solid #DEE1FF;
+            border-radius: 8px;
+            padding: 9px;
             font-size: 9px;
-            font-weight: 750;
-            letter-spacing: 1px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
         }}
 
 
@@ -2396,12 +2398,12 @@ class MainWindow(QMainWindow):
         =================================================== */
 
         #sentence {{
-            background: #091522;
+            background: #F8FAFC;
             border: 1px solid {BORDER};
-            border-radius: 12px;
-            padding: 10px;
-            font-size: 18px;
-            font-weight: 650;
+            border-radius: 10px;
+            padding: 12px;
+            font-size: 17px;
+            font-weight: 600;
             color: {TEXT};
         }}
 
@@ -2414,39 +2416,39 @@ class MainWindow(QMainWindow):
             background: {CARD_HOVER};
             color: {TEXT};
             border: 1px solid {BORDER};
-            border-radius: 10px;
-            padding: 8px 6px;
+            border-radius: 8px;
+            padding: 9px 8px;
             font-size: 10px;
             font-weight: 700;
         }}
 
         QPushButton:hover {{
-            background: #1A304B;
-            border-color: {CYAN};
+            background: #F1F3F6;
+            border-color: #C9CED8;
         }}
 
         QPushButton:pressed {{
-            background: #0B1726;
+            background: #E7EAF0;
         }}
 
         #speakButton {{
             background: {GREEN_DARK};
             color: {GREEN};
-            border: 1px solid #24634F;
+            border: 1px solid #D5E8DF;
         }}
 
         #speakButton:hover {{
-            background: #185341;
+            background: #DFF0E9;
         }}
 
         #clearButton {{
             background: {RED_DARK};
             color: {RED};
-            border: 1px solid #71333F;
+            border: 1px solid #F1D7DA;
         }}
 
         #clearButton:hover {{
-            background: #582832;
+            background: #F7E4E6;
         }}
 
 
@@ -2455,14 +2457,14 @@ class MainWindow(QMainWindow):
         =================================================== */
 
         #gestureBox {{
-            background: #0A1727;
+            background: #FAFBFC;
             border: 1px solid {BORDER};
-            border-radius: 10px;
+            border-radius: 9px;
         }}
 
         #gestureBox:hover {{
-            background: #102239;
-            border-color: {PURPLE};
+            background: #F5F6FA;
+            border-color: #CBCFEB;
         }}
 
         #gestureIcon {{
@@ -2472,7 +2474,7 @@ class MainWindow(QMainWindow):
         #gestureName {{
             color: {TEXT};
             font-size: 9px;
-            font-weight: 750;
+            font-weight: 700;
         }}
 
         #gestureDescription {{
@@ -2486,7 +2488,7 @@ class MainWindow(QMainWindow):
         =================================================== */
 
         #footer {{
-            color: #5F738D;
+            color: #98A1AE;
             font-size: 9px;
         }}
 
