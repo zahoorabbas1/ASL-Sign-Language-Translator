@@ -141,7 +141,7 @@ Recognition performance can vary depending on lighting, camera quality, hand pos
 
 Student & AI/Computer Vision Developer
 
-GitHub: `@zahoorabbas6`
+GitHub: `@zahoorabbas1`
 
 ---
 
